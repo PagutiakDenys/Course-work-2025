@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Онлайн-Бронювання Уроків Водіння</title>
+</head>
+<body>
+    <h1>🚗 Автошкола "Онлайн-Бронювання"</h1>
+    
+    <h2>🔑 Реєстрація / Вхід</h2>
+    <form id="auth-form">
+        <input type="text" id="username" placeholder="Логін" required><br>
+        <input type="password" id="password" placeholder="Пароль" required><br>
+        <select id="role">
+            <option value="Client">Клієнт</option>
+            <option value="Instructor">Інструктор</option>
+            <option value="Admin">Адмін</option>
+        </select>
+        <button type="submit" data-action="register">Реєстрація</button>
+        <button type="submit" data-action="login">Увійти</button>
+        <button type="button" id="logout-btn">Вийти</button>
+    </form>
+
+    <div id="status-message" style="margin-top: 10px;"></div>
+    <div id="user-info" style="font-weight: bold;"></div>
+
+    <hr>
+    
+    <div id="admin-panel" style="display:none;"></div>
+    
+    <div id="instructor-panel" style="display:none;"></div>
+    
+    <div id="client-panel" style="display:none;"></div>
+    
+    <hr>
+
+    <h2>📅 Актуальний Розклад</h2>
+    <button id="load-schedule-btn">Завантажити Розклад</button>
+    
+    <div id="schedule-list" style="margin-top: 15px;">
+        </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
